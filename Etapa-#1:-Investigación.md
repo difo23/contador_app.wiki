@@ -1,4 +1,4 @@
-## Investigación en la Etapa #1 
+## Investigación en la Etapa #1 del contador_app. 
 
 * _Cambios en el State:_ Se refieren a las actualizaciones de datos almacenados en el estado de un componente. Se realizan utilizando la función setState(), que está disponible en los componentes basados en clases y en los componentes funcionales mediante el uso de los hooks, como useState(). 
 
