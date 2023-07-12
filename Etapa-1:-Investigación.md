@@ -1,5 +1,6 @@
 ## Moisés Ricardo Zabala Bueno  2020-0927
 
+#
 
  - Cambios en el State: Cuando el State cambia, React Native se encarga de actualizar automáticamente la interfaz de usuario para reflejar los cambios. Para hacer cambios en el State se utiliza la función setState().
 
