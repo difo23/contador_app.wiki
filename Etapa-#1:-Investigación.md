@@ -1,4 +1,4 @@
-## Investigación en la Etapa #1 del contador_app. 
+## Investigación en la Etapa #1 / contador_app
 
 * _Cambios en el State:_ Se refieren a las actualizaciones de datos almacenados en el estado de un componente. Se realizan utilizando la función setState(), que está disponible en los componentes basados en clases y en los componentes funcionales mediante el uso de los hooks, como useState(). 
 
@@ -6,7 +6,7 @@
 
 * _Re-utilización de componentes:_ Permite crear componentes independientes y modularizados, los cuales pueden ser utilizados en múltiples partes de una aplicación. En esta app, se reutiliza el componente Fab para aumentar y decrementar el contador.
  
-* _ Pantallas:_ Son componentes que representan las diferentes vistas o páginas de una aplicación. Cada pantalla en React generalmente se representa por medio de un componente específico que define la estructura, estado y el contenido de dicha pantalla. En esta app, existen dos pantallas, la cuales son: “ContadorScreen” y “HolaMundoScreen”. 
+* _Pantallas:_ Son componentes que representan las diferentes vistas o páginas de una aplicación. Cada pantalla en React generalmente se representa por medio de un componente específico que define la estructura, estado y el contenido de dicha pantalla. En esta app, existen dos pantallas, la cuales son: “ContadorScreen” y “HolaMundoScreen”. 
 
 * _Componentes personalizados:_ Se crean mediante funciones o clases que extienden la clase Component. Estos componentes encapsulan una funcionalidad específica y pueden aceptar props (propiedades) como argumentos para personalizar su comportamiento y apariencia. En esta app, tenemos el componente personalizado “Fab”. 
 
@@ -16,7 +16,7 @@
 
 * _Tipando props:_ Ayuda a evitar errores y mejorar la calidad del código. Proporciona información sobre los tipos de datos esperados y hace que el código sea más legible y mantenible.
 
-## Componentes como: 
+### Componentes como: 
 
 * `View` Es la capa de presentación o interfaz de usuario, que generalmente está compuesta por componentes que renderizan y representan visualmente los datos y el estado de una aplicación.
 
